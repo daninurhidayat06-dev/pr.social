@@ -1,0 +1,5 @@
+curl_cffi>=0.7.4
+selectolax>=0.3.21
+playwright>=1.47.0
+PyYAML>=6.0.2
+pillow>=10.4.0
